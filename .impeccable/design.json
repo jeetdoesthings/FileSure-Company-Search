@@ -1,0 +1,430 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-29T04:19:12.167056+00:00",
+  "title": "Design System: FileSure",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "displayName": "Accent",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.0861 293.9)",
+          "oklch(26% 0.1383 293.9)",
+          "oklch(38% 0.1763 293.9)",
+          "oklch(49% 0.1896 293.9)",
+          "oklch(61% 0.1785 293.9)",
+          "oklch(72% 0.1461 293.9)",
+          "oklch(84% 0.0914 293.9)",
+          "oklch(95% 0.0297 293.9)"
+        ]
+      },
+      "tint": {
+        "displayName": "Tint",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.0055 296.4)",
+          "oklch(26% 0.0088 296.4)",
+          "oklch(38% 0.0113 296.4)",
+          "oklch(49% 0.0121 296.4)",
+          "oklch(61% 0.0114 296.4)",
+          "oklch(72% 0.0093 296.4)",
+          "oklch(84% 0.0058 296.4)",
+          "oklch(95% 0.0019 296.4)"
+        ]
+      },
+      "paper": {
+        "displayName": "Paper",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0000 146.3)",
+          "oklch(26% 0.0000 146.3)",
+          "oklch(38% 0.0000 146.3)",
+          "oklch(49% 0.0000 146.3)",
+          "oklch(61% 0.0000 146.3)",
+          "oklch(72% 0.0000 146.3)",
+          "oklch(84% 0.0000 146.3)",
+          "oklch(95% 0.0000 146.3)"
+        ]
+      },
+      "ink": {
+        "displayName": "Ink",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0201 280.4)",
+          "oklch(26% 0.0322 280.4)",
+          "oklch(38% 0.0411 280.4)",
+          "oklch(49% 0.0442 280.4)",
+          "oklch(61% 0.0416 280.4)",
+          "oklch(72% 0.0340 280.4)",
+          "oklch(84% 0.0213 280.4)",
+          "oklch(95% 0.0069 280.4)"
+        ]
+      },
+      "muted": {
+        "displayName": "Muted",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0153 276.7)",
+          "oklch(26% 0.0245 276.7)",
+          "oklch(38% 0.0313 276.7)",
+          "oklch(49% 0.0336 276.7)",
+          "oklch(61% 0.0317 276.7)",
+          "oklch(72% 0.0259 276.7)",
+          "oklch(84% 0.0162 276.7)",
+          "oklch(95% 0.0053 276.7)"
+        ]
+      },
+      "line": {
+        "displayName": "Line",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0055 291.3)",
+          "oklch(26% 0.0088 291.3)",
+          "oklch(38% 0.0113 291.3)",
+          "oklch(49% 0.0121 291.3)",
+          "oklch(61% 0.0114 291.3)",
+          "oklch(72% 0.0093 291.3)",
+          "oklch(84% 0.0058 291.3)",
+          "oklch(95% 0.0019 291.3)"
+        ]
+      },
+      "table-head": {
+        "displayName": "Table Head",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0024 286.3)",
+          "oklch(26% 0.0039 286.3)",
+          "oklch(38% 0.0049 286.3)",
+          "oklch(49% 0.0053 286.3)",
+          "oklch(61% 0.0050 286.3)",
+          "oklch(72% 0.0041 286.3)",
+          "oklch(84% 0.0026 286.3)",
+          "oklch(95% 0.0008 286.3)"
+        ]
+      },
+      "table-label": {
+        "displayName": "Table Label",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0155 276.6)",
+          "oklch(26% 0.0249 276.6)",
+          "oklch(38% 0.0318 276.6)",
+          "oklch(49% 0.0341 276.6)",
+          "oklch(61% 0.0321 276.6)",
+          "oklch(72% 0.0263 276.6)",
+          "oklch(84% 0.0165 276.6)",
+          "oklch(95% 0.0053 276.6)"
+        ]
+      },
+      "record": {
+        "displayName": "Record",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0165 276.1)",
+          "oklch(26% 0.0265 276.1)",
+          "oklch(38% 0.0338 276.1)",
+          "oklch(49% 0.0363 276.1)",
+          "oklch(61% 0.0342 276.1)",
+          "oklch(72% 0.0280 276.1)",
+          "oklch(84% 0.0175 276.1)",
+          "oklch(95% 0.0057 276.1)"
+        ]
+      },
+      "company": {
+        "displayName": "Company",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0198 277.1)",
+          "oklch(26% 0.0318 277.1)",
+          "oklch(38% 0.0406 277.1)",
+          "oklch(49% 0.0436 277.1)",
+          "oklch(61% 0.0411 277.1)",
+          "oklch(72% 0.0336 277.1)",
+          "oklch(84% 0.0210 277.1)",
+          "oklch(95% 0.0068 277.1)"
+        ]
+      },
+      "active": {
+        "displayName": "Active",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0484 161.3)",
+          "oklch(26% 0.0777 161.3)",
+          "oklch(38% 0.0991 161.3)",
+          "oklch(49% 0.1066 161.3)",
+          "oklch(61% 0.1003 161.3)",
+          "oklch(72% 0.0821 161.3)",
+          "oklch(84% 0.0514 161.3)",
+          "oklch(95% 0.0167 161.3)"
+        ]
+      },
+      "active-bg": {
+        "displayName": "Active Bg",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0094 166.1)",
+          "oklch(26% 0.0151 166.1)",
+          "oklch(38% 0.0193 166.1)",
+          "oklch(49% 0.0208 166.1)",
+          "oklch(61% 0.0195 166.1)",
+          "oklch(72% 0.0160 166.1)",
+          "oklch(84% 0.0100 166.1)",
+          "oklch(95% 0.0032 166.1)"
+        ]
+      },
+      "strike-off": {
+        "displayName": "Strike Off",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0685 17.9)",
+          "oklch(26% 0.1099 17.9)",
+          "oklch(38% 0.1402 17.9)",
+          "oklch(49% 0.1508 17.9)",
+          "oklch(61% 0.1419 17.9)",
+          "oklch(72% 0.1162 17.9)",
+          "oklch(84% 0.0727 17.9)",
+          "oklch(95% 0.0236 17.9)"
+        ]
+      },
+      "strike-off-bg": {
+        "displayName": "Strike Off Bg",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0074 17.4)",
+          "oklch(26% 0.0118 17.4)",
+          "oklch(38% 0.0151 17.4)",
+          "oklch(49% 0.0162 17.4)",
+          "oklch(61% 0.0153 17.4)",
+          "oklch(72% 0.0125 17.4)",
+          "oklch(84% 0.0078 17.4)",
+          "oklch(95% 0.0025 17.4)"
+        ]
+      },
+      "liquidation": {
+        "displayName": "Liquidation",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0507 63.4)",
+          "oklch(26% 0.0814 63.4)",
+          "oklch(38% 0.1038 63.4)",
+          "oklch(49% 0.1116 63.4)",
+          "oklch(61% 0.1050 63.4)",
+          "oklch(72% 0.0860 63.4)",
+          "oklch(84% 0.0538 63.4)",
+          "oklch(95% 0.0175 63.4)"
+        ]
+      },
+      "liquidation-bg": {
+        "displayName": "Liquidation Bg",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0140 86.5)",
+          "oklch(26% 0.0224 86.5)",
+          "oklch(38% 0.0286 86.5)",
+          "oklch(49% 0.0308 86.5)",
+          "oklch(61% 0.0290 86.5)",
+          "oklch(72% 0.0237 86.5)",
+          "oklch(84% 0.0148 86.5)",
+          "oklch(95% 0.0048 86.5)"
+        ]
+      },
+      "amalgamated": {
+        "displayName": "Amalgamated",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0544 260.6)",
+          "oklch(26% 0.0873 260.6)",
+          "oklch(38% 0.1114 260.6)",
+          "oklch(49% 0.1197 260.6)",
+          "oklch(61% 0.1127 260.6)",
+          "oklch(72% 0.0923 260.6)",
+          "oklch(84% 0.0577 260.6)",
+          "oklch(95% 0.0187 260.6)"
+        ]
+      },
+      "amalgamated-bg": {
+        "displayName": "Amalgamated Bg",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0084 266.0)",
+          "oklch(26% 0.0136 266.0)",
+          "oklch(38% 0.0173 266.0)",
+          "oklch(49% 0.0186 266.0)",
+          "oklch(61% 0.0175 266.0)",
+          "oklch(72% 0.0143 266.0)",
+          "oklch(84% 0.0090 266.0)",
+          "oklch(95% 0.0029 266.0)"
+        ]
+      },
+      "status": {
+        "displayName": "Status",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0160 270.5)",
+          "oklch(26% 0.0258 270.5)",
+          "oklch(38% 0.0329 270.5)",
+          "oklch(49% 0.0353 270.5)",
+          "oklch(61% 0.0333 270.5)",
+          "oklch(72% 0.0272 270.5)",
+          "oklch(84% 0.0170 270.5)",
+          "oklch(95% 0.0055 270.5)"
+        ]
+      },
+      "status-bg": {
+        "displayName": "Status Bg",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0038 271.3)",
+          "oklch(26% 0.0061 271.3)",
+          "oklch(38% 0.0077 271.3)",
+          "oklch(49% 0.0083 271.3)",
+          "oklch(61% 0.0078 271.3)",
+          "oklch(72% 0.0064 271.3)",
+          "oklch(84% 0.0040 271.3)",
+          "oklch(95% 0.0013 271.3)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page heading"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Result count and dialog heading"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Company name"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Register cells"
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Column labels"
+      },
+      "status": {
+        "displayName": "Status",
+        "purpose": "Company status"
+      },
+      "identifier": {
+        "displayName": "Identifier",
+        "purpose": "CIN"
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": [
+      {
+        "name": "compact-table",
+        "value": "1100px"
+      },
+      {
+        "name": "stacked-records",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "680px"
+      },
+      {
+        "name": "compact-filter",
+        "value": "420px"
+      },
+      {
+        "name": "stacked-filters",
+        "value": "354px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Search tips",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Open the help dialog.",
+      "html": "<button class=\"ds-btn\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2M12 17h.01\"/></svg>Search tips</button>",
+      "css": ".ds-btn{font:14px 'Inter Variable',sans-serif;font-weight:520;color:#45465b;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px;border-radius:7px;border:0;background:transparent;cursor:pointer;min-height:36px}.ds-btn:hover:not(:disabled),.ds-btn[aria-pressed=true]{color:var(--accent,#6437b7);background:var(--tint,#f5f3fc)}.ds-btn:focus-visible{outline:2px solid var(--accent,#6437b7);outline-offset:2px}.ds-btn:disabled{opacity:.45;cursor:default}"
+    },
+    {
+      "name": "Clear filters",
+      "kind": "button",
+      "refersTo": "button-link",
+      "description": "Reset the selected filters.",
+      "html": "<button class=\"ds-btn\">Clear filters</button>",
+      "css": ".ds-btn{font:14px 'Inter Variable',sans-serif;font-weight:520;color:#45465b;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px;border-radius:7px;border:0;background:transparent;cursor:pointer;min-height:36px}.ds-btn:hover:not(:disabled),.ds-btn[aria-pressed=true]{color:var(--accent,#6437b7);background:var(--tint,#f5f3fc)}.ds-btn:focus-visible{outline:2px solid var(--accent,#6437b7);outline-offset:2px}.ds-btn:disabled{opacity:.45;cursor:default}.ds-btn{color:var(--accent,#6437b7)}"
+    },
+    {
+      "name": "Saved",
+      "kind": "button",
+      "refersTo": "button-saved",
+      "description": "Toggle saved records.",
+      "html": "<button class=\"ds-btn\" aria-pressed=\"false\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M6 3H18V21L12 17L6 21Z\"/></svg>Saved <b>2</b></button>",
+      "css": ".ds-btn{font:14px 'Inter Variable',sans-serif;font-weight:520;color:#45465b;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px;border-radius:7px;border:0;background:transparent;cursor:pointer;min-height:36px}.ds-btn:hover:not(:disabled),.ds-btn[aria-pressed=true]{color:var(--accent,#6437b7);background:var(--tint,#f5f3fc)}.ds-btn:focus-visible{outline:2px solid var(--accent,#6437b7);outline-offset:2px}.ds-btn:disabled{opacity:.45;cursor:default}.ds-btn{border:1px solid #dcdbe7;padding:7px 12px}.ds-btn b{font-size:12px;font-weight:600;padding:2px 6px;background:#eee9fd;color:var(--accent,#6437b7);border-radius:5px}"
+    },
+    {
+      "name": "Company search",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Find a record by name or number.",
+      "html": "<label class=\"ds-search\"><svg aria-hidden=\"true\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0M17 17l5 5\"/></svg><input aria-label=\"Company search\" placeholder=\"Name, former name or CIN\"><kbd>/</kbd></label>",
+      "css": ".ds-search{font:14px 'Inter Variable',sans-serif;display:flex;align-items:center;gap:14px;border:1px solid #b4a3de;border-radius:11px;padding:0 19px;height:62px;box-sizing:border-box;background:white;color:var(--accent,#6437b7)}.ds-search input{font:inherit;font-size:17px;flex:1;min-width:0;border:0;outline:none;color:#1a1930;caret-color:var(--accent,#6437b7)}.ds-search input::placeholder{color:#696b80}.ds-search kbd{font:inherit;font-size:15px;color:var(--muted,#606479);border:1px solid #dedee8;padding:4px 9px;border-radius:5px;background:#fafafd}.ds-search:focus-within{outline:2px solid var(--accent,#6437b7);outline-offset:2px}"
+    },
+    {
+      "name": "State filter",
+      "kind": "input",
+      "refersTo": "filter",
+      "description": "Narrow records by state.",
+      "html": "<label class=\"ds-filter\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M20 10Q20 15 12 22Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0\"/></svg><select aria-label=\"State\"><option>State</option><option>Goa</option></select><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M6 9l6 6 6-6\"/></svg></label>",
+      "css": ".ds-filter{font:14px 'Inter Variable',sans-serif;position:relative;display:inline-flex;border:1px solid #d9dae5;border-radius:8px;background:white;color:#34364d}.ds-filter svg{position:absolute;top:11px;left:13px;pointer-events:none;color:#65677d}.ds-filter svg:last-child{left:auto;right:12px}.ds-filter select{font:inherit;font-weight:510;color:inherit;appearance:none;background:transparent;border:0;outline:none;cursor:pointer;padding:0 36px 0 39px;height:40px}.ds-filter:hover,.ds-filter:has(option:nth-child(2):checked){border-color:#9681c2;color:var(--accent,#6437b7)}.ds-filter:focus-within{outline:2px solid var(--accent,#6437b7);outline-offset:2px}"
+    },
+    {
+      "name": "Active status",
+      "kind": "chip",
+      "refersTo": "status-active",
+      "description": "Show registration status.",
+      "html": "<span class=\"ds-status\">Active</span>",
+      "css": ".ds-status{display:inline-flex;align-items:center;gap:6px;font:550 12px/1.45 'Inter Variable',sans-serif;padding:4px 9px;border-radius:20px;background:#e6f7ef;color:#08734d}.ds-status:before{content:'';border-radius:50%;background:currentColor;width:6px;height:6px}"
+    },
+    {
+      "name": "Pagination",
+      "kind": "nav",
+      "refersTo": "pagination",
+      "description": "Show range and adjacent pages.",
+      "html": "<nav class=\"ds-pages\"><span>1–10 of 600</span><button class=\"ds-btn\" disabled><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M15 18l-6-6 6-6\"/></svg>Previous</button><button class=\"ds-btn\">Next<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M9 18l6-6-6-6\"/></svg></button></nav>",
+      "css": ".ds-btn{font:14px 'Inter Variable',sans-serif;font-weight:520;color:#45465b;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px;border-radius:7px;border:0;background:transparent;cursor:pointer;min-height:36px}.ds-btn:hover:not(:disabled),.ds-btn[aria-pressed=true]{color:var(--accent,#6437b7);background:var(--tint,#f5f3fc)}.ds-btn:focus-visible{outline:2px solid var(--accent,#6437b7);outline-offset:2px}.ds-btn:disabled{opacity:.45;cursor:default}.ds-pages{font:14px 'Inter Variable',sans-serif;display:flex;align-items:center;gap:10px;color:var(--muted,#606479)}.ds-pages span{margin-right:auto}.ds-pages button{border:1px solid var(--line,#e6e5ee);color:#191a31}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Company Register",
+    "overview": "FileSure gives readers a consistent place to check a company number when two names look alike. Each name leads a record, with its identifier close below. Fine rules and aligned figures let the eye move between records.\n\nThe folded violet F introduces the accent used on controls. A pale lavender band sets the search field apart from the white register.",
+    "keyCharacteristics": [
+      "Navy text on white paper",
+      "Violet controls and lavender focus areas",
+      "Monospaced identifiers and tabular figures"
+    ],
+    "rules": [
+      {
+        "name": "The Status Rule",
+        "body": "Pair every status color with its written label and a matching dot.",
+        "section": "colors"
+      },
+      {
+        "name": "The Figures Rule",
+        "body": "Use tabular numerals across the register and a monospaced face for the CIN. Right-align paid-up capital.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do keep names and identifiers together at every width.",
+      "Do retain visible keyboard focus on compound controls."
+    ],
+    "donts": [
+      "Don't wrap individual records in cards.",
+      "Don't use gradients or animate results as the query changes."
+    ]
+  }
+}
