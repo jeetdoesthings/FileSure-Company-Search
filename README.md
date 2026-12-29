@@ -1,5 +1,7 @@
 # FileSure company search
 
+[Live company search](https://jeetdoesthings.github.io/FileSure-Company-Search/) · [Codex conversation](ai-chats/FileSure.md) · [Screenshots](ai-chats/)
+
 A static React and TypeScript app for searching 600 fictional Indian companies. It runs entirely in the browser. No credentials, API keys or backend are required.
 
 ## Run locally
@@ -72,6 +74,8 @@ See the [original baseline](evaluation/baseline.md) and [before-and-after compar
 npm run build
 npm run preview
 ```
+
+GitHub Pages serves the root of the `gh-pages` branch. That branch contains the built files and a `.nojekyll` marker. Updates to `main` require a fresh build and publication to `gh-pages`.
 
 The build type-checks the project and generates `dist/`. Deploy that directory to a static host over HTTPS for clipboard access. Configure the host to install with `npm ci`, build with `npm run build` and publish `dist`. Relative asset paths support a repository subdirectory. No server routes or environment variables are required.
 
